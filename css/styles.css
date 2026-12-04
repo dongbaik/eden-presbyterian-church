@@ -1626,3 +1626,11 @@ img.photo-tile { object-fit: cover; }
 .hero__title { font-family: "Noto Serif KR", Georgia, serif; font-weight: 700; letter-spacing: -0.02em; }
 .hero__title .kr { display: block; white-space: nowrap; font-size: clamp(1.4rem, 7.4vw, 4.2rem); line-height: 1.12; }
 .hero__title .en { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic !important; font-weight: 500; letter-spacing: 0; }
+
+/* Privacy policy page */
+.privacy h2 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
+.privacy p { line-height: 1.8; margin: 0 0 .9rem; }
+.privacy__meta { color: var(--muted); font-size: .9rem; }
+.privacy__en { color: var(--muted); font-size: .95rem; }
+.privacy code { font-size: .9em; background: rgba(0, 0, 0, .05); padding: .05em .35em; border-radius: 4px; }
+.privacy a { overflow-wrap: anywhere; }
