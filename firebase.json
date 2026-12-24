@@ -20,7 +20,7 @@
     "redirects": [
       {
         "source": "/offering",
-        "destination": "/giving.html",
+        "destination": "https://oregoneden.com/#giving",
         "type": 301
       },
       {
