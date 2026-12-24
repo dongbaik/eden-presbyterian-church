@@ -19,6 +19,11 @@
     "trailingSlash": false,
     "redirects": [
       {
+        "source": "/offering",
+        "destination": "/giving.html",
+        "type": 301
+      },
+      {
         "source": "/admin",
         "destination": "https://sites.google.com/oregoneden.com/shortcuts/home",
         "type": 302
