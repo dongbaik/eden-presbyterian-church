@@ -69,7 +69,7 @@
   /* --- Newcomer registration QR dialog --- */
   const qrTriggers = document.querySelectorAll("[data-qr-dialog]");
   if (qrTriggers.length) {
-    const registrationUrl = "https://forms.gle/TqHZK4pUQ7dxFtd66";
+    const registrationUrl = "https://docs.google.com/forms/d/e/1FAIpQLSdEgc7DDEbo0_EW3rUMp7tFkaEpxM74E3c_qjYkW1yJRTXNEw/viewform";
     const qrDialog = document.createElement("dialog");
 
     qrDialog.className = "qr-dialog";
@@ -79,7 +79,7 @@
         <button class="qr-dialog__close" type="button" aria-label="닫기">&times;</button>
         <span class="eyebrow">Newcomer Registration</span>
         <h2 class="qr-dialog__title" id="qrDialogTitle">새신자 등록 QR</h2>
-        <img class="qr-dialog__image" src="assets/newcomer-registration-qr.png" width="640" height="640" alt="새신자 등록 구글폼 QR 코드" />
+        <img class="qr-dialog__image" src="assets/newcomer-registration-qr.png?v=20261225" width="640" height="640" alt="새신자 등록 구글폼 QR 코드" />
         <p class="qr-dialog__text">휴대폰 카메라로 QR 코드를 스캔해 등록 폼을 열어 주세요.</p>
         <a class="link-arrow qr-dialog__link" href="${registrationUrl}" target="_blank" rel="noopener">등록 폼 직접 열기</a>
       </div>`;
