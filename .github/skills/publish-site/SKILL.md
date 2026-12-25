@@ -45,7 +45,13 @@ npm install -g firebase-tools
 
 ## Everyday deploy (the common case)
 
-Once the project + domain are already set up, publishing is just:
+**Pushing or merging to `main` deploys automatically.**
+[sync-gallery.yml](../../workflows/sync-gallery.yml) runs on every push to
+`main`, syncs the gallery, then deploys to Firebase Hosting (~1–2 min). Check
+it with `gh run list --workflow sync-gallery.yml --limit 1`, or redeploy main
+without a push via `gh workflow run sync-gallery.yml -f force_deploy=true`.
+
+To deploy the local working tree directly instead:
 
 ```powershell
 firebase deploy --only hosting
@@ -159,5 +165,5 @@ serves this site with a valid certificate.
   *and* firebase-ignored (they live under `tools/`). Never deploy them.
 - **`.firebaserc`** is safe to commit (it only holds the project ID). Auth tokens
   live in the CLI's own config, never in the repo.
-- Keep `git push` (GitHub) and `firebase deploy` as **separate** actions — GitHub
-  is the source of truth / preview, Firebase is production.
+- `main` is production: anything pushed or merged to `main` goes live
+  automatically. Do unfinished work on a branch and merge it when it's ready.
