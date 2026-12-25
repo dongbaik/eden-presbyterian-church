@@ -23,7 +23,8 @@ it the link works for the owner but not for visitors.
 ## Automatic daily sync
 
 [sync-gallery.yml](../../workflows/sync-gallery.yml) runs every day on GitHub
-Actions. It needs no Google sign-in for Photos:
+Actions, and on every push to `main` (where it always deploys, so merged
+changes go live). It needs no Google sign-in for Photos:
 
 1. [import_album_links.py](./scripts/import_album_links.py) adds share links
    submitted through the gallery Google Form (`oregoneden.com/addalbum`,

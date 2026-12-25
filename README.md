@@ -48,13 +48,12 @@ python3 -m http.server 5510
 
 ### 업데이트 배포 · Publish an update
 ```bash
-# 1) 소스 저장 (GitHub)
-git add -A; git commit -m "..."; git push origin main
-# 2) 프로덕션 반영 (oregoneden.com)
-firebase deploy --only hosting
+git add -A; git commit -m "..."; git push origin main   # 또는 PR을 main에 머지
 ```
-> GitHub `main`(소스)과 Firebase(프로덕션)는 **독립적**입니다. `git push`는 배포하지 않으며,
-> 라이브 반영은 `firebase deploy`로만 이루어집니다.
+> `main`에 push/머지하면 GitHub Actions
+> ([sync-gallery.yml](.github/workflows/sync-gallery.yml))가 갤러리를 동기화한 뒤
+> 자동으로 Firebase에 배포합니다(약 1–2분). 로컬에서 직접 배포하려면
+> `firebase deploy --only hosting`을 사용합니다.
 >
 > 전체 절차(로그인·프로젝트·도메인 연결)는 **`publish-site` 스킬**
 > ([.github/skills/publish-site/SKILL.md](.github/skills/publish-site/SKILL.md))에 정리되어 있습니다.

@@ -2,9 +2,14 @@ name: Sync gallery from Google Photos
 
 # Refreshes the album cards on gallery.html once a day, adds album links
 # submitted through the gallery Google Form, and deploys to Firebase Hosting
-# when anything changed. See .github/skills/update-gallery/SKILL.md.
+# when anything changed. Every push to main (e.g. a merged PR) also runs it
+# and always deploys, so main and the live site stay in sync. Pushes made by
+# this workflow use GITHUB_TOKEN and do not re-trigger it.
+# See .github/skills/update-gallery/SKILL.md.
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "17 11 * * *" # daily, ~3-4 AM Pacific
   workflow_dispatch:
@@ -29,14 +34,18 @@ concurrency:
 env:
   FIREBASE_PROJECT: oregon-eden-church-3b37b
   DRY_RUN: ${{ inputs.dry_run == true }}
-  FORCE_DEPLOY: ${{ inputs.force_deploy == true }}
+  FORCE_DEPLOY: ${{ inputs.force_deploy == true || github.event_name == 'push' }}
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # Check out the branch tip rather than the triggering commit, so a run
+      # queued behind another one never deploys an older main.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
