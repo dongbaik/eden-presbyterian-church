@@ -25,6 +25,8 @@
 
 # --- 2026 ---
 # --- 새로 추가된 앨범 (원하는 위치로 옮기세요) ---
+# 폼으로 추가됨 2026-12-25
+https://photos.google.com/share/AF1QipM8Oa6FYcTTV33tfYUGBCiQT7QB11XxwIamBeB6o2gX7Uuh-Cep4YOEl3bopC1JKA?key=Yk9zQnFhaUpzMWVZQjhSRW02cWJEakgyazZkSjZn
 # 폼으로 추가됨 2026-12-24
 https://photos.google.com/share/AF1QipPjGHJwIrPAtI5XRlJWtSaC2OeMocYntrIRH2lPwhPVepT2sdENTuayaiKAjSyubw?key=a1doR1VyVXFkQXRObnpzX0JWdWkyckdUUi1NX2JR
 # 2026 Summer picnic
